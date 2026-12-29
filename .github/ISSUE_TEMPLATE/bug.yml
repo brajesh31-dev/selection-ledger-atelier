@@ -1,0 +1,17 @@
+name: Selection behavior issue
+description: Report reproducible fictional selection state
+title: "[Selection] "
+body:
+  - type: textarea
+    id: state
+    attributes:
+      label: Fictional swatches, filters and viewport
+      description: Do not include personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual selection receipt
+    validations:
+      required: true
