@@ -2,7 +2,7 @@
 
 ![Original twelve-swatch catalogue](site/art/cover.svg)
 
-A fictional editorial material collection and real native checkbox selection study. See [the site](https://brajesh31-dev.github.io/selection-ledger-atelier/) when hosted verification and deployment are complete. There are no real goods, orders, files, accounts, users, or uploaded data.
+A fictional editorial material collection and real native checkbox selection study. See [the site](https://brajesh31-dev.github.io/selection-ledger-atelier/) now that hosted verification and deployment are complete. There are no real goods, orders, files, accounts, users, or uploaded data.
 
 ## Contents
 
@@ -84,3 +84,9 @@ No personal information, uploads, real allocation, commerce, account, external r
 - [Framer Halden listing](https://www.framer.com/marketplace/templates/halden/) broad editorial hierarchy only. No template code, asset, text, font or layout copied. No affiliation.
 
 [Model](docs/MODEL.md) · [Design](docs/DESIGN.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Notice](NOTICE.md)
+
+## Verified live checkpoint — 2026-12-29
+
+[Source commit 3bb8774](https://github.com/brajesh31-dev/selection-ledger-atelier/commit/3bb8774b7fb954097319a5fa6fff435fba1ea376) matched all 33 frozen files (52,699 bytes). [Pages verify and deploy](https://github.com/brajesh31-dev/selection-ledger-atelier/actions/runs/52593250689) and [CodeQL](https://github.com/brajesh31-dev/selection-ledger-atelier/actions/runs/52593250652) succeeded. Hosted Node passed both model suites and the hosted Chromium fixture exited successfully after eight width/motion journeys. CodeQL logged 4/4 JavaScript and 2/2 Actions files scanned and both result uploads successful. Separately, an independent exact list/Set oracle on the uploaded source passed 112,647 assertions across all 4,096 domain masks, 512 eligible selections and 24,576 group/filter/scope states, including state summaries, selection/clearing, disabled exclusion and preservation of selections outside the visible scope.
+
+Directly on the live bench the opening Ochre-only selection showed one of nine, with native paper and global checkboxes exposed as mixed, and Frost/Rust/Slate disabled. Space on the mixed paper checkbox selected three eligible swatches. The cool filter then displayed one of four visible and retained two hidden, with three of nine globally selected. Space on the global mixed control selected all four visible, giving six global and two hidden. Clear visible left Ochre and Clay selected, with zero visible and two hidden. Undo restored six; Clear all removed them; Undo restored selection while retaining cool filter. Reset restored Ochre-only, both all filters and zero history. Space on Clay selected it and the exact SVG rectangle at x145, y8 with fill #ac624b and stroke width 4. Filtering to cloth disabled the hidden paper and glaze group controls. Four canonical pages and the custom 404 rendered; four displayed original images loaded; no page-origin console error or horizontal overflow in the checked live flow. About/homepage, 16 topics, Discussions, main-only were verified; zero displayed code, dependency, malware and secret alerts, zero open PRs/issues. These are observed checkpoints, not a general security or accessibility certification. No real records, allocations, submissions, or accounts are represented.
