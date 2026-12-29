@@ -1,0 +1,3 @@
+# Verification
+
+Node tests exhaust 4,096 candidate masks, 512 valid masks across all 12 filter pairs and four scopes, 24,576 scope operation groups, and malformed domain checks. The independent oracle uses explicit eligible IDs, list intersections and Set union/difference. Hosted browser fixture enters the bench from home for four widths × two motion preferences. It checks exact native properties, keyboard Space and touch, visible/hidden selected counts, disabled swatches, two clear scopes, Undo keeping filters, Reset restoring filters, actual SVG positions/fills/stroke, named receipts, routes, 404, strict viewport overflow, page errors, and first-party GETs only. Hosted Pages and CodeQL results pending execution.
