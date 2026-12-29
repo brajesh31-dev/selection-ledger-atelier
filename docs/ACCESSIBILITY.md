@@ -1,0 +1,3 @@
+# Accessibility
+
+Native checkbox and select elements have explicit labels. A fieldset and legend name each family; group checkbox describes its visible scope. Mixed state is the native indeterminate property and numeric count. Empty scopes disable the group checkbox. Disabled specimens carry textual labels. Filters hide rows and fieldsets without clearing global selection. Native Space operation remains intact. Focus outlines, text receipts and status announcements complement color. Undo and reset use distinct named buttons. Actual browser fixtures cover keyboard/touch and viewport constraints, not every assistive technology.
