@@ -1,0 +1,3 @@
+# Design
+
+Original material-catalogue identity: cream paper, black ruling, ochre, teal and twelve chosen colors. Oversized editorial type and the twelve-swatch cover introduce three distinct original specimen plates. The bench uses fieldsets and a separate editorial receipt instead of replacing native inputs. Color chips are decorative beside explicit names; disabled entries have text labels. The SVG ledger shows all twelve entries and selected outlines. At small widths, grid tracks stack; fieldsets, labels and checkboxes remain visible with no horizontal page overflow. No copied template source/artwork or external font.
